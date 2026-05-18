@@ -1,0 +1,538 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="tr"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;title&gt;Hacıveli Köyü Resmi Portalı&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">*{</p>
+<p class="p1">margin:0;</p>
+<p class="p1">padding:0;</p>
+<p class="p1">box-sizing:border-box;</p>
+<p class="p1">scroll-behavior:smooth;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">body{</p>
+<p class="p1">font-family:'Poppins',sans-serif;</p>
+<p class="p1">background:#f2f2f2;</p>
+<p class="p1">color:#222;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* HEADER */</p>
+<p class="p2"><br></p>
+<p class="p1">header{</p>
+<p class="p1">height:100vh;</p>
+<p class="p1">background:</p>
+<p class="p1">linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),</p>
+<p class="p1">url('https://images.unsplash.com/photo-1506744038136-46273834b3fb') center/cover;</p>
+<p class="p1">display:flex;</p>
+<p class="p1">justify-content:center;</p>
+<p class="p1">align-items:center;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">color:white;</p>
+<p class="p1">position:relative;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero h1{</p>
+<p class="p1">font-size:75px;</p>
+<p class="p1">margin-bottom:20px;</p>
+<p class="p1">text-shadow:0 0 20px rgba(0,0,0,0.6);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero p{</p>
+<p class="p1">font-size:24px;</p>
+<p class="p1">margin-bottom:35px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero button{</p>
+<p class="p1">padding:16px 38px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:50px;</p>
+<p class="p1">background:#0d6b3f;</p>
+<p class="p1">color:white;</p>
+<p class="p1">font-size:18px;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">transition:0.3s;</p>
+<p class="p1">font-weight:bold;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero button:hover{</p>
+<p class="p1">background:#0a4d2d;</p>
+<p class="p1">transform:scale(1.08);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* BAYRAK */</p>
+<p class="p2"><br></p>
+<p class="p1">.flag{</p>
+<p class="p1">position:absolute;</p>
+<p class="p1">top:25px;</p>
+<p class="p1">left:25px;</p>
+<p class="p1">font-size:45px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* NAV */</p>
+<p class="p2"><br></p>
+<p class="p1">nav{</p>
+<p class="p1">background:#0d6b3f;</p>
+<p class="p1">padding:18px;</p>
+<p class="p1">position:sticky;</p>
+<p class="p1">top:0;</p>
+<p class="p1">z-index:999;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">box-shadow:0 0 15px rgba(0,0,0,0.2);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav a{</p>
+<p class="p1">color:white;</p>
+<p class="p1">text-decoration:none;</p>
+<p class="p1">margin:0 18px;</p>
+<p class="p1">font-weight:600;</p>
+<p class="p1">transition:0.3s;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav a:hover{</p>
+<p class="p1">color:#ffd700;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* SECTION */</p>
+<p class="p2"><br></p>
+<p class="p1">section{</p>
+<p class="p1">padding:90px 10%;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.title{</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">margin-bottom:60px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.title h2{</p>
+<p class="p1">font-size:44px;</p>
+<p class="p1">color:#0d6b3f;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* ABOUT */</p>
+<p class="p2"><br></p>
+<p class="p1">.about{</p>
+<p class="p1">display:grid;</p>
+<p class="p1">grid-template-columns:1fr 1fr;</p>
+<p class="p1">gap:45px;</p>
+<p class="p1">align-items:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.about img{</p>
+<p class="p1">width:100%;</p>
+<p class="p1">border-radius:25px;</p>
+<p class="p1">height:450px;</p>
+<p class="p1">object-fit:cover;</p>
+<p class="p1">box-shadow:0 0 25px rgba(0,0,0,0.2);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.about-text{</p>
+<p class="p1">background:white;</p>
+<p class="p1">padding:40px;</p>
+<p class="p1">border-radius:25px;</p>
+<p class="p1">box-shadow:0 0 20px rgba(0,0,0,0.1);</p>
+<p class="p1">line-height:1.8;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* GALERİ */</p>
+<p class="p2"><br></p>
+<p class="p1">.gallery{</p>
+<p class="p1">display:grid;</p>
+<p class="p1">grid-template-columns:repeat(auto-fit,minmax(280px,1fr));</p>
+<p class="p1">gap:25px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.gallery img{</p>
+<p class="p1">width:100%;</p>
+<p class="p1">height:250px;</p>
+<p class="p1">object-fit:cover;</p>
+<p class="p1">border-radius:20px;</p>
+<p class="p1">transition:0.4s;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.gallery img:hover{</p>
+<p class="p1">transform:scale(1.04);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* VIDEO */</p>
+<p class="p2"><br></p>
+<p class="p1">.video-area{</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.video-area iframe{</p>
+<p class="p1">width:100%;</p>
+<p class="p1">max-width:900px;</p>
+<p class="p1">height:500px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:25px;</p>
+<p class="p1">box-shadow:0 0 20px rgba(0,0,0,0.2);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* NEWS */</p>
+<p class="p2"><br></p>
+<p class="p1">.news{</p>
+<p class="p1">display:grid;</p>
+<p class="p1">grid-template-columns:repeat(auto-fit,minmax(300px,1fr));</p>
+<p class="p1">gap:30px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card{</p>
+<p class="p1">background:white;</p>
+<p class="p1">padding:35px;</p>
+<p class="p1">border-radius:25px;</p>
+<p class="p1">box-shadow:0 0 20px rgba(0,0,0,0.1);</p>
+<p class="p1">transition:0.3s;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card:hover{</p>
+<p class="p1">transform:translateY(-10px);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card h3{</p>
+<p class="p1">margin-bottom:18px;</p>
+<p class="p1">color:#0d6b3f;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* DERNEK */</p>
+<p class="p2"><br></p>
+<p class="p1">.dernek{</p>
+<p class="p1">background:white;</p>
+<p class="p1">padding:45px;</p>
+<p class="p1">border-radius:25px;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">box-shadow:0 0 20px rgba(0,0,0,0.1);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.dernek button{</p>
+<p class="p1">margin-top:25px;</p>
+<p class="p1">padding:15px 35px;</p>
+<p class="p1">background:#0d6b3f;</p>
+<p class="p1">color:white;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:50px;</p>
+<p class="p1">font-size:17px;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* İLETİŞİM */</p>
+<p class="p2"><br></p>
+<p class="p1">.contact{</p>
+<p class="p1">background:#0d6b3f;</p>
+<p class="p1">color:white;</p>
+<p class="p1">padding:60px;</p>
+<p class="p1">border-radius:30px;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">box-shadow:0 0 20px rgba(0,0,0,0.2);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.contact p{</p>
+<p class="p1">margin:15px 0;</p>
+<p class="p1">font-size:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* WHATSAPP */</p>
+<p class="p2"><br></p>
+<p class="p1">.whatsapp{</p>
+<p class="p1">position:fixed;</p>
+<p class="p1">right:20px;</p>
+<p class="p1">bottom:20px;</p>
+<p class="p1">background:#25D366;</p>
+<p class="p1">color:white;</p>
+<p class="p1">width:70px;</p>
+<p class="p1">height:70px;</p>
+<p class="p1">border-radius:50%;</p>
+<p class="p1">display:flex;</p>
+<p class="p1">align-items:center;</p>
+<p class="p1">justify-content:center;</p>
+<p class="p1">font-size:34px;</p>
+<p class="p1">text-decoration:none;</p>
+<p class="p1">box-shadow:0 0 15px rgba(0,0,0,0.3);</p>
+<p class="p1">z-index:999;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* FOOTER */</p>
+<p class="p2"><br></p>
+<p class="p1">footer{</p>
+<p class="p1">background:#111;</p>
+<p class="p1">color:white;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">padding:30px;</p>
+<p class="p1">margin-top:50px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* MOBILE */</p>
+<p class="p2"><br></p>
+<p class="p1">@media(max-width:900px){</p>
+<p class="p2"><br></p>
+<p class="p1">.hero h1{</p>
+<p class="p1">font-size:46px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero p{</p>
+<p class="p1">font-size:18px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.about{</p>
+<p class="p1">grid-template-columns:1fr;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav a{</p>
+<p class="p1">display:block;</p>
+<p class="p1">margin:12px 0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.video-area iframe{</p>
+<p class="p1">height:250px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- HEADER --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="flag"&gt;🇹🇷&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="hero"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;Hacıveli Köyü&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Doğanın huzuru, kültürün kalbi</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="document.getElementById('hakkinda').scrollIntoView();"&gt;</p>
+<p class="p1">Köyü Keşfet</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- NAV --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;a href="#hakkinda"&gt;Hakkımızda&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#galeri"&gt;Galeri&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#video"&gt;Video&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#haberler"&gt;Haberler&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#dernek"&gt;Dernek&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#iletisim"&gt;İletişim&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- HAKKINDA --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="hakkinda"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="title"&gt;</p>
+<p class="p1">&lt;h2&gt;Hakkımızda&lt;/h2&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="about"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="about-text"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Hacıveli Köyüne Hoş Geldiniz 🌿&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Hacıveli Köyü doğal güzellikleri, samimi insanları ve köklü kültürüyle özel bir yaşam alanıdır.</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Bu portal üzerinden köy haberlerini, etkinlikleri, videoları ve duyuruları takip edebilirsiniz.</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Birlik, dayanışma ve kültürümüzü yaşatmak için oluşturulan resmi köy portalıdır.</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- GALERİ --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="galeri"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="title"&gt;</p>
+<p class="p1">&lt;h2&gt;Köy Galerisi 📷&lt;/h2&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="gallery"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- VIDEO --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="video"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="title"&gt;</p>
+<p class="p1">&lt;h2&gt;Köy Tanıtım Videosu 🎥&lt;/h2&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="video-area"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;iframe<span class="Apple-converted-space"> </span></p>
+<p class="p1">src="https://www.youtube.com/embed/dQw4w9WgXcQ"</p>
+<p class="p1">allowfullscreen&gt;</p>
+<p class="p1">&lt;/iframe&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- HABERLER --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="haberler"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="title"&gt;</p>
+<p class="p1">&lt;h2&gt;Son Haberler 📰&lt;/h2&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="news"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card"&gt;</p>
+<p class="p1">&lt;h3&gt;🌿 Yayla Şenliği&lt;/h3&gt;</p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Bu yılki yayla şenliği için hazırlıklar başladı.</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card"&gt;</p>
+<p class="p1">&lt;h3&gt;🚜 Yol Çalışmaları&lt;/h3&gt;</p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Köy yollarında bakım ve düzenleme çalışmaları sürüyor.</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card"&gt;</p>
+<p class="p1">&lt;h3&gt;🏡 Sosyal Alan Projesi&lt;/h3&gt;</p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Çocuklar ve gençler için yeni sosyal alanlar planlanıyor.</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- DERNEK --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="dernek"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="title"&gt;</p>
+<p class="p1">&lt;h2&gt;Köy Derneği 🕌&lt;/h2&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="dernek"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Hacıveli Köyü Dayanışma Derneği&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Köyümüzün kültürünü yaşatmak ve birlik beraberliği güçlendirmek amacıyla faaliyet göstermektedir.</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button&gt;</p>
+<p class="p1">Derneğe Katıl</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- İLETİŞİM --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="iletisim"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="contact"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;İletişim 📞&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;📍 Hacıveli Köyü&lt;/p&gt;</p>
+<p class="p1">&lt;p&gt;📞 0555 555 55 55&lt;/p&gt;</p>
+<p class="p1">&lt;p&gt;✉️ info@hacivelikoyu.com&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;iframe</p>
+<p class="p1">src="https://maps.google.com/maps?q=istanbul&amp;t=&amp;z=10&amp;ie=UTF8&amp;iwloc=&amp;output=embed"</p>
+<p class="p1">width="100%"</p>
+<p class="p1">height="350"</p>
+<p class="p1">style="border:0;border-radius:20px;"&gt;</p>
+<p class="p1">&lt;/iframe&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- WHATSAPP --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;a class="whatsapp" href="https://wa.me/905555555555" target="_blank"&gt;</p>
+<p class="p1">💬</p>
+<p class="p1">&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- FOOTER --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">© 2026 Hacıveli Köyü Resmi Web Portalı 🇹🇷</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
